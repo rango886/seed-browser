@@ -1,6 +1,6 @@
 {
   "name": "seed-browser",
-  "version": "2.0.0",
+  "version": "0.1.0",
   "description": "AI-friendly browser control: multi-browser CLI, seed-browser run (JS with a global seedBrowser), per-domain function libraries",
   "main": "dist/sdk/index.js",
   "types": "src/sdk/index.ts",
